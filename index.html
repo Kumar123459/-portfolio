@@ -1,184 +1,237 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>G Anil | Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body>
-  <header class="topbar">
-    <div class="container topbar__inner">
-      <div>
-        <p class="eyebrow">G Anil</p>
-        <span>Andhra Pradesh, India</span>
-      </div>
-      <nav class="socials">
-        <a href="#" target="_blank" rel="noreferrer">LinkedIn</a>
-        <a href="#" target="_blank" rel="noreferrer">GitHub</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio of Anil G, an aspiring full-stack developer and AI/ML graduate." />
+    <title>Anil G | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="container nav">
+        <a href="#home" class="brand">Anil G</a>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
       </nav>
-    </div>
-  </header>
+    </header>
 
-  <main>
-    <section class="hero section--primary">
-      <div class="container hero__content">
-        <div>
-          <p class="eyebrow">Full Stack Developer</p>
-          <h1>Hi, I'm <span>G Anil</span></h1>
-          <p class="intro">
-            I’m an aspiring developer focused on building responsive, polished web experiences and intelligent solutions using Python, JavaScript, and modern web technologies.
-          </p>
-          <div class="hero__actions">
-            <a href="#contact" class="btn btn--primary">Contact Me</a>
-            <a href="#projects" class="btn btn--secondary">View Projects</a>
-          </div>
-        </div>
-        <div class="hero__card">
-          <div class="hero__card__header">
-            <p class="eyebrow">Professional Summary</p>
-            <p class="hero__badge">Front-End & AI Workflow Developer</p>
-          </div>
-          <div class="hero__info">
-            <p><strong>Email:</strong> <a href="mailto:anilganilg83@gmail.com">anilganilg83@gmail.com</a></p>
-            <p><strong>Phone:</strong> <a href="tel:+918125421053">8125421053</a></p>
-            <p><strong>Location:</strong> Andhra Pradesh, India</p>
-          </div>
-          <div class="hero__stats">
-            <div>
-              <span>Python</span>
-              <small>Web, automation, AI workflows</small>
+    <main id="home">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Aspiring Full Stack Developer</p>
+            <h1>
+              Hi, I’m <span>Anil G</span>.<br />
+              I build thoughtful digital experiences.
+            </h1>
+            <p class="lead">
+              I’m a B.Tech AIML graduate from Andhra Pradesh with a strong interest in frontend development,
+              modern web interfaces, and data-driven problem solving.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">View Projects</a>
+              <a class="btn btn-secondary" href="mailto:anilganilg83@gmail.com">Contact Me</a>
             </div>
-            <div>
-              <span>HTML & CSS</span>
-              <small>Responsive pages with Bootstrap</small>
+            <ul class="quick-facts">
+              <li><strong>Location:</strong> Andhra Pradesh, India</li>
+              <li><strong>Email:</strong> anilganilg83@gmail.com</li>
+              <li><strong>Mobile:</strong> 8125421053</li>
+            </ul>
+          </div>
+
+          <div class="hero-card">
+            <div class="avatar">AG</div>
+            <h3>Core Stack</h3>
+            <p>Python • HTML • CSS • JavaScript • Bootstrap • SQL • MongoDB • Power BI</p>
+            <div class="chip-row">
+              <span class="chip">Frontend</span>
+              <span class="chip">NLP</span>
+              <span class="chip">Data Analytics</span>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="section container" id="about">
-      <div class="section__header">
-        <p class="eyebrow">Objective</p>
-        <h2>Driven to Learn, Build, and Deliver</h2>
-      </div>
-      <p class="section__text">
-        Aspiring to join a forward-thinking company where I can leverage my technical skills, continuously learn, and actively contribute to innovative solutions that drive business growth.
-      </p>
-    </section>
-
-    <section class="skills section--alt">
-      <div class="container skills__grid">
-        <div class="skill-card">
-          <h3>Languages</h3>
-          <p>Python, HTML, CSS, JavaScript</p>
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">About Me</p>
+            <h2>Driven by curiosity and practical impact.</h2>
+          </div>
+          <div class="about-grid">
+            <article class="card">
+              <h3>Objective</h3>
+              <p>
+                I aspire to join a forward-thinking company where I can leverage my technical skills,
+                continuously learn, and contribute to innovative solutions that drive business growth.
+              </p>
+            </article>
+            <article class="card">
+              <h3>What I bring</h3>
+              <p>
+                I enjoy turning ideas into responsive interfaces, building data-backed experiences, and
+                applying AI/ML concepts to solve meaningful problems.
+              </p>
+            </article>
+          </div>
         </div>
-        <div class="skill-card">
-          <h3>Frameworks</h3>
-          <p>Bootstrap, Flexbox</p>
+      </section>
+
+      <section id="skills" class="section section-alt">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Technical Skills</p>
+            <h2>Tools, languages, and frameworks I work with.</h2>
+          </div>
+          <div class="skills-grid">
+            <article class="skill-card">
+              <h3>Languages</h3>
+              <p>Python, HTML, CSS, JavaScript</p>
+            </article>
+            <article class="skill-card">
+              <h3>Frameworks</h3>
+              <p>Bootstrap, Flexbox</p>
+            </article>
+            <article class="skill-card">
+              <h3>Databases</h3>
+              <p>SQL, MongoDB</p>
+            </article>
+            <article class="skill-card">
+              <h3>Tools</h3>
+              <p>Microsoft Power BI</p>
+            </article>
+          </div>
         </div>
-        <div class="skill-card">
-          <h3>Databases</h3>
-          <p>SQL, MongoDB</p>
+      </section>
+
+      <section id="experience" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Experience</p>
+            <h2>Hands-on experience in building polished frontend products.</h2>
+          </div>
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h3>Full Stack Developer Intern</h3>
+                <p class="meta">Apr 2024 – Jun 2024 • IIDT-BlackBucks • Remote, Andhra Pradesh</p>
+                <ul>
+                  <li>Worked as a frontend developer implementing study-comrade product interfaces.</li>
+                  <li>Designed and developed responsive websites using HTML, CSS, and Bootstrap.</li>
+                </ul>
+              </div>
+            </article>
+          </div>
         </div>
-        <div class="skill-card">
-          <h3>Tools</h3>
-          <p>Microsoft Power BI</p>
+      </section>
+
+      <section id="education" class="section section-alt">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Education</p>
+            <h2>Academic foundation in technology and analytics.</h2>
+          </div>
+          <div class="card-grid">
+            <article class="card">
+              <h3>B.Tech in AIML</h3>
+              <p class="meta">2021 – 2025 • Anantha Lakshmi Institute of Technology & Sciences</p>
+              <p>8.1 CGPA • Anantapur, Andhra Pradesh</p>
+            </article>
+            <article class="card">
+              <h3>Intermediate</h3>
+              <p class="meta">2019 – 2021 • Sri Chaitanya Junior College</p>
+              <p>8.56 CGPA • Vijayawada, Andhra Pradesh</p>
+            </article>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="section container" id="experience">
-      <div class="section__header">
-        <p class="eyebrow">Experience</p>
-        <h2>Full Stack Developer Intern</h2>
-      </div>
-      <p class="section__meta">IIDT-BlackBucks — Remote, Andhra Pradesh, India</p>
-      <p class="section__meta">Apr 2024 – Jun 2024</p>
-      <ul class="bullets">
-        <li>Worked as a front-end developer implementing product UI for Study Comrade solutions.</li>
-        <li>Designed and developed dynamic, responsive websites using HTML, CSS, and Bootstrap.</li>
-      </ul>
-    </section>
-
-    <section class="section section--alt container" id="education">
-      <div class="section__header">
-        <p class="eyebrow">Education</p>
-        <h2>Academic Background</h2>
-      </div>
-      <div class="education-grid">
-        <article class="education-card">
-          <h3>B.Tech in AIML</h3>
-          <p>Anantha Lakshmi Institute of Technology & Sciences</p>
-          <p>Anantapur, Andhra Pradesh</p>
-          <p class="section__meta">2021 – 2025 | CGPA: 8.1</p>
-        </article>
-        <article class="education-card">
-          <h3>Board of Intermediate Education</h3>
-          <p>Sri Chaitanya Junior College</p>
-          <p>Vijayawada, Andhra Pradesh</p>
-          <p class="section__meta">2019 – 2021 | CGPA: 8.56</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section container" id="projects">
-      <div class="section__header">
-        <p class="eyebrow">Projects</p>
-        <h2>Sentiment Analysis in Emergency Calls</h2>
-      </div>
-      <ul class="bullets">
-        <li>Developed an NLP-based system to analyze emergency call transcripts and identify emotional state and urgency.</li>
-        <li>Applied tokenization, stop-word removal, and text normalization to improve data quality.</li>
-        <li>Used machine learning algorithms to classify calls into high, medium, and low priority.</li>
-        <li>Detected panic, fear, distress, and anger to support faster emergency response decisions.</li>
-        <li>Generated urgency scores and alerts for police dispatchers to prioritize critical incidents.</li>
-        <li>Improved emergency call management by reducing response time and assisting authorities in handling high-risk situations.</li>
-      </ul>
-      <p class="section__meta">Technologies Used: NLP, Machine Learning, Sentiment Analysis, Topic Modeling</p>
-    </section>
-
-    <section class="section section--alt container" id="workshops">
-      <div class="section__header">
-        <p class="eyebrow">Workshops & Certifications</p>
-        <h2>Professional Development</h2>
-      </div>
-      <ul class="bullets">
-        <li>Data Analytics Workshop using Power BI to create interactive dashboards.</li>
-        <li>AI Workflows Automation Workshop project with CCBP Nxtwave.</li>
-        <li>Model Context Protocol training.</li>
-      </ul>
-    </section>
-
-    <section class="contact section--primary" id="contact">
-      <div class="container contact__grid">
-        <div>
-          <p class="eyebrow">Let's Connect</p>
-          <h2>Ready to contribute to your next project</h2>
-          <p>
-            If you are looking for a motivated developer with strong front-end and AI workflow experience, let's talk.
-          </p>
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Projects</p>
+            <h2>Projects that blend NLP, machine learning, and practical impact.</h2>
+          </div>
+          <div class="card-grid">
+            <article class="card project-card">
+              <h3>Sentiment Analysis in Emergency Calls</h3>
+              <p>
+                Developed an NLP-based system to analyze emergency call transcripts and identify emotional
+                state and urgency level.
+              </p>
+              <ul>
+                <li>Applied preprocessing such as tokenization and stop-word removal.</li>
+                <li>Classified calls into high, medium, and low urgency levels.</li>
+                <li>Detected emotions like panic, fear, distress, and anger.</li>
+              </ul>
+              <p class="meta">Technologies: NLP, Machine Learning, Sentiment Analysis, Topic Modeling</p>
+            </article>
+          </div>
         </div>
-        <div class="contact-card">
-          <p><strong>Email</strong></p>
-          <a href="mailto:anilganilg83@gmail.com">anilganilg83@gmail.com</a>
-          <p><strong>Phone</strong></p>
-          <a href="tel:+918125421053">8125421053</a>
-          <p><strong>Location</strong></p>
-          <span>Andhra Pradesh, India</span>
-        </div>
-      </div>
-    </section>
-  </main>
+      </section>
 
-  <footer class="footer">
-    <div class="container">
-      <p>&copy; 2026 G Anil. Built with HTML, CSS &amp; JavaScript.</p>
-    </div>
-  </footer>
-</body>
+      <section id="workshops" class="section section-alt">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Workshops & Certifications</p>
+            <h2>Continuous learning through practical workshops and certifications.</h2>
+          </div>
+          <div class="card-grid">
+            <article class="card">
+              <h3>Data Analytics Workshop</h3>
+              <p>Power BI dashboard creation and data visualization.</p>
+            </article>
+            <article class="card">
+              <h3>AI Workflows Automation Workshop</h3>
+              <p>CCBP Nxtwave</p>
+            </article>
+            <article class="card">
+              <h3>Model Context Protocol</h3>
+              <p>Certification focused on modern context-aware integrations.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container contact-card">
+          <div>
+            <p class="eyebrow">Let’s connect</p>
+            <h2>Open to exciting opportunities and collaborations.</h2>
+          </div>
+          <div class="contact-links">
+            <a href="mailto:anilganilg83@gmail.com">anilganilg83@gmail.com</a>
+            <a href="tel:+918125421053">+91 8125421053</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>© <span id="year"></span> Anil G. All rights reserved.</p>
+        <p>Built with passion, creativity, and a touch of elegance.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
 </html>
